@@ -1,0 +1,12 @@
+# Godot
+.import/
+.godot/
+# macOS
+.DS_Store
+# Editor junk
+*.swp
+*.tmp
+# Local saves & cache
+saves/
+# Exported builds
+exports/builds/
